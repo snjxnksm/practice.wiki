@@ -4,3 +4,4 @@
  + [[Jenkins]]
  + [[Maven]]
  + [[Nexus]]
+ + [[Git]]
