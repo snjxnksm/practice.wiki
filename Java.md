@@ -14,6 +14,8 @@ javaです。java。あの有名なJava
 3. 環境変数を追加する
  31. JAVA_HOME=C:\Java\jdk1.7.0_40
  32. PATH=%JAVA_HOME%\bin
+
 これでひとまず、動くはず。
+
 ### RHELクローン
 ### Mac
