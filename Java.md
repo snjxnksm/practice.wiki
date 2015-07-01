@@ -1,0 +1,19 @@
+# Java
+javaです。java。あの有名なJava
+
+[Java （日本語）](http://www.oracle.com/technetwork/jp/java/index.html)
+
+[Java ダウンロードサイト](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+
+## 各環境向けインストール（手動編）
+基本的には、インストーラを手に入れて実行し、パスを通すという手順。
+### Windows
+1. 上記DLサイトより、Win向けを落としてくる。
+2. インストールする。
+ 21. インストールする際には、「C:\Java\jdk1.7.0_40」とかにする。
+3. 環境変数を追加する
+ 31. JAVA_HOME=C:\Java\jdk1.7.0_40
+ 32. PATH=%JAVA_HOME%\bin
+これでひとまず、動くはず。
+### RHELクローン
+### Mac
