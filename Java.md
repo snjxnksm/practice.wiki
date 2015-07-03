@@ -1,9 +1,8 @@
 # Java
 javaです。java。あの有名なJava
-
-[Java （日本語）](http://www.oracle.com/technetwork/jp/java/index.html)
-
-[Java ダウンロードサイト](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
++ [Java （日本語）](http://www.oracle.com/technetwork/jp/java/index.html)
++ [Java ダウンロードサイト](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+ + [Java アーカイブ（過去Verはこちらから）](http://www.oracle.com/technetwork/java/archive-139210.html)
 
 ## 各環境向けインストール（手動編）
 基本的には、インストーラを手に入れて実行し、パスを通すという手順。
