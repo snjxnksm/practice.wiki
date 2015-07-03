@@ -1,6 +1,6 @@
 # Java
 javaです。java。あの有名なJava  
-以下、ダウンロードする場合は事前に開発者ライセンスの取得が必要となる。  
+以下、ダウンロードする場合は事前に[[oracle開発者ライセンス]]の取得が必要となる。  
 + [Java （日本語）](http://www.oracle.com/technetwork/jp/java/index.html)
 + [Java ダウンロードサイト](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
  + [Java アーカイブ（過去Verはこちらから）](http://www.oracle.com/technetwork/java/archive-139210.html)
