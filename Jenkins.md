@@ -14,10 +14,8 @@ https://wiki.jenkins-ci.org/display/JA/Jenkins
 
 * http://jenkins-ci.org/ からwarファイルを入手する。  
  * [[tomcat]]などが用意されていれば、そのままwarファイルをデプロイしてやる。
- * コマンドラインから起動する場合は、以下のようにする。これで `http://localhost:8080/` でアクセスできる。
-```
-> java -jar jenkins.war
-```
+ * コマンドラインから起動する場合は、以下のようにする。これで `http://localhost:8080/` でアクセスできる。  
+`> java -jar jenkins.war`  
 * http://jenkins-ci.org/ からインストーラを入手してインストールする。  
 Windows版の場合はきっとこちらが便利。
 
