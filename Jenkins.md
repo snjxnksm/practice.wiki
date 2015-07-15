@@ -7,7 +7,7 @@ https://wiki.jenkins-ci.org/display/JA/Jenkins
 
 ## インストール
 
-[[Java]]が動くようにしておくこと。
+[[Java]]が動くようにしておくこと。少なくともjdk1.5以上を準備する。
 
 ### 手動でインストール
 ### yumからインストール
