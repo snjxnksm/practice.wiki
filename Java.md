@@ -35,5 +35,28 @@ javaです。java。あの有名なJava
 パッケージ管理を使ったJavaのインストール方法。
 
 ## Windows
+
+[[Chocolatey]]を使う。
+
+```
+> cinst jdk7
+または
+> cinst jdk8
+```
+
+
 ## RHELクローン
+
+おなじみyumを使う
+
+```
+# yum install java-1.7.0-openjdk
+```
+
 ## Mac
+
+[[homebrew]]+caskでインストールできる。
+
+```
+brew cask install java
+```
