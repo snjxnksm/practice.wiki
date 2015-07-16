@@ -21,4 +21,6 @@ http://maven.apache.org/download.cgi
 2. yumでインストールする。  
 ` > yum install -y apache-maven`
 
-
+### windowsでchoco
+Windowsでも、[[chocolatey]]がインストールされていれば１動作でインストールできる。  
+` > cinst maven `
