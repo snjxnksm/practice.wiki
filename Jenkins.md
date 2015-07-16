@@ -60,7 +60,7 @@ https://bitnami.com/stack/jenkins
 `> service httpd restart`
 
 ## 最初のセキュリティ設定
-Jenkinsは結構強力なツールで、わりとなんでもできちゃうので、まず管理者ユーザを作る。
+Jenkinsは結構強力なツールで、わりとなんでもできちゃうので、まず管理者ユーザを作ったうえでanonymousでは何もできないようにしておく。
 
 1. ログイン認証の追加
  11. Jenkinsの管理＞グローバルセキュリティの設定  
