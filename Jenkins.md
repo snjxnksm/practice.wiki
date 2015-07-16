@@ -38,6 +38,7 @@ https://bitnami.com/stack/jenkins
 ## apache と連携
 
 外部公開の手順はいろいろあるが、ここではすでに動作しているapacheにリバースプロキシで連携させる設定を追加してみる。
+https://snjx.info/jenkins/  
 
 1. /etc/sysconfig/jenkins を編集する。  
 最終行付近に、JENKINS_ARGSがあるので、そこにURLのプレフィクスを設定する。  
