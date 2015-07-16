@@ -17,7 +17,8 @@ https://wiki.jenkins-ci.org/display/JA/Jenkins
  * コマンドラインから起動する場合は、以下のようにする。これで `http://localhost:8080/` でアクセスできる。  
 `> java -jar jenkins.war`  
 * http://jenkins-ci.org/ からインストーラを入手してインストールする。  
-Windows版の場合はきっとこちらが便利。
+Windows版の場合はきっとこちらが便利。  
+インストーラを使った際には、サービスの登録まで自動でやってくれる模様。  
 
 ### yumからインストール
 
