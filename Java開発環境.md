@@ -5,3 +5,4 @@
 * [[Java]]
 * [[Jenkins]]
 * [[maven]]
+ * [[nexus]]
