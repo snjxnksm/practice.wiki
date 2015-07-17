@@ -15,8 +15,6 @@ http://maven.apache.org/download.cgi
 3. パスを通す。
 
 ### yumからインストール
-http://pkg.jenkins-ci.org/redhat/ など参考に  
-
 1. リポジトリを追加する。  
 ` > wget http://repos.fedorapeople.org/repos/dchen/apache-maven/epel-apache-maven.repo -O /etc/yum.repos.d/epel-apache-maven.repo`  
 ` > sed -i s/\$releasever/6/g /etc/yum.repos.d/epel-apache-maven.repo`  
