@@ -22,6 +22,8 @@ CentOSなどのバージョンによってはうまくいかない。以下の�
 2. yumでインストールする。  
 ` > yum install -y apache-maven`
 
+CentOS5以下の場合は、上記 @repos.fedorapeople.org@ からrpmを取得してyumからローカルrpmのインストールをトライしてみてもいいかもしれない。自己責任でね。
+
 ### windowsでchoco
 Windowsでも、[[chocolatey]]がインストールされていれば１動作でインストールできる。  
 ` > cinst maven `
