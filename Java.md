@@ -44,7 +44,7 @@ javaです。java。あの有名なJava
 または
 > cinst jdk8
 ```
-
+これで、環境変数「JAVA_HOME」まで面倒見てくれる。
 
 ## RHELクローン
 
