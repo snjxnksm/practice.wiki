@@ -25,6 +25,7 @@
 * [[oracle]]
 * [[MySQL]]
 * [[PostgreSQL]]
+* [[Sqlite]]
 
 # 素振り
 
