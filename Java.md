@@ -5,7 +5,7 @@ javaです。java。あの有名なJava
 + [Java ダウンロードサイト](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
  + [Java アーカイブ（過去Verはこちらから）](http://www.oracle.com/technetwork/java/archive-139210.html)
 
-## 各環境向けインストール（手動編）
+# 各環境向けインストール（手動編）
 基本的には、インストーラを手に入れて実行し、パスを通すという手順。
 
 ### Windows
