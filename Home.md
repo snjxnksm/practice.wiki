@@ -16,6 +16,7 @@
 * [[Java]]のアプリケーションサーバ
  * [[Tomcat]]
  * [[JBoss]]
+ * [[GlassFish]]
 * [[Ruby]]のアプリケーションサーバ
  * [[Passenger]]
 
