@@ -8,4 +8,4 @@ yumやapt-getなどと同じもの。
 Windows10では、OneGetというパッケージ管理が搭載されるが、そこからChocolateyのリポジトリも参照される模様。  
 http://www.softantenna.com/wp/windows/oneget/
 
-名称は  PackageManagement 。
+名称は OneGetから PackageManagementへ変更になった模様 。
