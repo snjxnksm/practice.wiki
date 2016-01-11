@@ -52,6 +52,7 @@ javaです。java。あの有名なJava
 
 ```
 # yum install java-1.7.0-openjdk
+# yum install java-1.7.0-openjdk.devel
 ```
 
 ## Mac
