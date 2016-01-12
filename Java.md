@@ -49,10 +49,15 @@ javaです。java。あの有名なJava
 ## RHELクローン
 
 おなじみyumを使う
-
+１行目が実行環境で、２行目が
 ```
 # yum install java-1.7.0-openjdk
 # yum install java-1.7.0-openjdk.devel
+```
+java8の場合は1.8にする。
+```
+# yum install java-1.8.0-openjdk
+# yum install java-1.8.0-openjdk.devel
 ```
 
 ## Mac
